@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌤️ Weather Dashboard</h1>
+        </header>
+
+        <div class="search-section">
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="Enter city name..." 
+                class="search-input"
+            >
+            <button id="searchBtn" class="search-btn">Search</button>
+        </div>
+
+        <div id="errorMessage" class="error-message"></div>
+
+        <div id="weatherContainer" class="weather-container">
+            <!-- Current Weather -->
+            <div class="current-weather">
+                <div class="city-info">
+                    <h2 id="cityName">--</h2>
+                    <p id="weatherDescription">--</p>
+                </div>
+                <div class="weather-main">
+                    <img id="weatherIcon" src="" alt="weather icon" class="weather-icon">
+                    <div class="temperature">
+                        <span id="temp">--</span>°C
+                    </div>
+                </div>
+            </div>
+
+            <!-- Weather Details -->
+            <div class="weather-details">
+                <div class="detail-card">
+                    <span class="label">Feels Like</span>
+                    <span class="value" id="feelsLike">--°C</span>
+                </div>
+                <div class="detail-card">
+                    <span class="label">Humidity</span>
+                    <span class="value" id="humidity">--%</span>
+                </div>
+                <div class="detail-card">
+                    <span class="label">Wind Speed</span>
+                    <span class="value" id="windSpeed">-- m/s</span>
+                </div>
+                <div class="detail-card">
+                    <span class="label">Pressure</span>
+                    <span class="value" id="pressure">-- hPa</span>
+                </div>
+                <div class="detail-card">
+                    <span class="label">Visibility</span>
+                    <span class="value" id="visibility">-- km</span>
+                </div>
+                <div class="detail-card">
+                    <span class="label">UV Index</span>
+                    <span class="value" id="uvIndex">--</span>
+                </div>
+            </div>
+
+            <!-- Forecast -->
+            <div class="forecast-section">
+                <h3>5-Day Forecast</h3>
+                <div id="forecastContainer" class="forecast-container">
+                    <!-- Forecast cards will be inserted here -->
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Weather data powered by OpenWeatherMap API</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
